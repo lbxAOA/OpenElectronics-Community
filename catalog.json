@@ -1,0 +1,442 @@
+{
+  "format": "openelectronics-community-catalog",
+  "version": 1,
+  "repository": "lbxAOA/OpenElectronics-Community",
+  "branch": "main",
+  "updatedAt": "2026-12-26T14:13:49Z",
+  "projects": [
+    {
+      "id": "lm2596-to220-5-buck",
+      "title": "LM2596 Buck",
+      "description": "Buck converter · TO-220-5.",
+      "category": "buck",
+      "topology": "Buck",
+      "package": "TO-220-5",
+      "tags": [
+        "Buck",
+        "TO-220-5",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm2596-to220-5-buck",
+      "entry": "lm2596-to220-5-buck.kicad_pro",
+      "files": [
+        {
+          "name": "lm2596-to220-5-buck.kicad_pcb",
+          "sha256": "5180a9855cc9e4bd4bee53a0892950cfedaebdd75e4be8e0feb6f03f1abb66b7",
+          "bytes": 92215
+        },
+        {
+          "name": "lm2596-to220-5-buck.kicad_pro",
+          "sha256": "93231a918fce961958737584de0ba96735e072b417f02b0cbc1c9d5cd3949011",
+          "bytes": 233
+        },
+        {
+          "name": "lm2596-to220-5-buck.kicad_sch",
+          "sha256": "5ca5e0faa51b506dff9e960275c3ca67890ba1ef14327b16ab6e4535e4ab4f48",
+          "bytes": 58454
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "7511d35219a9c49f703fbe9b3714eda68da76fdbc61ee883b97c5e92d9801a88",
+          "bytes": 201
+        },
+        {
+          "name": "symbols/lm2596-to220-5-buck.kicad_sym",
+          "sha256": "9439b0640cdc7d7894d645e18bd8092b92fbee7c6129ec2f50dca71ec864b30b",
+          "bytes": 3289
+        }
+      ],
+      "totalBytes": 154392
+    },
+    {
+      "id": "tps61046-bga6-boost",
+      "title": "TPS61046 Boost",
+      "description": "Boost converter · BGA-6.",
+      "category": "boost",
+      "topology": "Boost",
+      "package": "BGA-6",
+      "tags": [
+        "Boost",
+        "BGA-6",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/tps61046-bga6-boost",
+      "entry": "tps61046-bga6-boost.kicad_pro",
+      "files": [
+        {
+          "name": "sym-lib-table",
+          "sha256": "faf7b40bdc31ab9295f424592921fac8911757b2b2132b3daf09a49ac17a8c48",
+          "bytes": 201
+        },
+        {
+          "name": "symbols/tps61046-bga6-boost.kicad_sym",
+          "sha256": "2a3d8cd62ea4eefa693faf1dd99468c7dd50fb80149fb116b6b5d864ec0f8436",
+          "bytes": 3075
+        },
+        {
+          "name": "tps61046-bga6-boost.kicad_pcb",
+          "sha256": "195eac19d773b90ac453db4227bd3cca40965287ca3d8372ab4841113c941649",
+          "bytes": 60305
+        },
+        {
+          "name": "tps61046-bga6-boost.kicad_pro",
+          "sha256": "e67a62178ac97f6fde33216342158ae4ff5856684771615647c4d5b783512164",
+          "bytes": 236
+        },
+        {
+          "name": "tps61046-bga6-boost.kicad_sch",
+          "sha256": "a2d6221a6419d9eceeac10dcfe032e8e1c89de25b2fcc286b47c6f1812eadc44",
+          "bytes": 56549
+        }
+      ],
+      "totalBytes": 120366
+    },
+    {
+      "id": "lm2735-msop8-sepic",
+      "title": "LM2735 SEPIC",
+      "description": "SEPIC converter · MSOP-8.",
+      "category": "buck-boost",
+      "topology": "SEPIC",
+      "package": "MSOP-8",
+      "tags": [
+        "SEPIC",
+        "MSOP-8",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm2735-msop8-sepic",
+      "entry": "lm2735-msop8-sepic.kicad_pro",
+      "files": [
+        {
+          "name": "lm2735-msop8-sepic.kicad_pcb",
+          "sha256": "5672faee1d18e68a5686fc289d87b404c7cfa968c945618e590b1d503da64ab8",
+          "bytes": 95326
+        },
+        {
+          "name": "lm2735-msop8-sepic.kicad_pro",
+          "sha256": "cfab65d8dc982316de85b34d95220b4491ed494b3b34af067712ce5363176e09",
+          "bytes": 232
+        },
+        {
+          "name": "lm2735-msop8-sepic.kicad_sch",
+          "sha256": "31818a8828356ae70b34fb7eb0295591b40e14b1b9c49cfa730882a2e511a923",
+          "bytes": 67636
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "028fe8730b85eafc71961875f1b0fc45548aefc71cfc0588d815ad86b2475547",
+          "bytes": 200
+        },
+        {
+          "name": "symbols/lm2735-msop8-sepic.kicad_sym",
+          "sha256": "f5b58a65975770f7ddd9f9ca57c21ea70dd0cc042c9acd2c699c25c2f1fd1ea6",
+          "bytes": 4334
+        }
+      ],
+      "totalBytes": 167728
+    },
+    {
+      "id": "lm25017-wson8-flybuck",
+      "title": "LM25017 Fly-Buck",
+      "description": "Fly-Buck converter · WSON-8.",
+      "category": "isolated",
+      "topology": "Fly-Buck",
+      "package": "WSON-8",
+      "tags": [
+        "Fly-Buck",
+        "WSON-8",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm25017-wson8-flybuck",
+      "entry": "lm25017-wson8-flybuck.kicad_pro",
+      "files": [
+        {
+          "name": "footprints/lm25017-wson8-flybuck.pretty/L_Wurth_WE-DD-7345straight.kicad_mod",
+          "sha256": "a78c06275ff465b201ddbed607d52ce95451a7f67483deeb6ce43973e2f80306",
+          "bytes": 8370
+        },
+        {
+          "name": "fp-lib-table",
+          "sha256": "702fdd4777df25fad4d3da30be40ece59a0f9abf5a2f1808645129f916281197",
+          "bytes": 184
+        },
+        {
+          "name": "lm25017-wson8-flybuck.kicad_pcb",
+          "sha256": "16db0d1e2ae562d67433a4b6fad8bd2d8420c2ef49f81a161d31da7fff616a47",
+          "bytes": 137362
+        },
+        {
+          "name": "lm25017-wson8-flybuck.kicad_pro",
+          "sha256": "720421f22f073456d54d61951c89185689dd41fba0bd48f37dc4602b78430e41",
+          "bytes": 239
+        },
+        {
+          "name": "lm25017-wson8-flybuck.kicad_sch",
+          "sha256": "1eed72e1ecb43597bb87568cc8ea90cbda74ef242aaf443ed6c16269d46c611f",
+          "bytes": 100303
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "6a7f00e7016f041a118f0d54346285ebdea7a5eac5b6c4591d738be60ec0b0f3",
+          "bytes": 203
+        },
+        {
+          "name": "symbols/lm25017-wson8-flybuck.kicad_sym",
+          "sha256": "b9629e1f980b45134b6bbbf24107de22619ac2f2ea6411147dbded2760390250",
+          "bytes": 3803
+        }
+      ],
+      "totalBytes": 250464
+    },
+    {
+      "id": "lm5001-soic8-boost",
+      "title": "LM5001 Boost",
+      "description": "Boost converter · SOIC-8.",
+      "category": "boost",
+      "topology": "Boost",
+      "package": "SOIC-8",
+      "tags": [
+        "Boost",
+        "SOIC-8",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm5001-soic8-boost",
+      "entry": "lm5001-soic8-boost.kicad_pro",
+      "files": [
+        {
+          "name": "lm5001-soic8-boost.kicad_pcb",
+          "sha256": "a06e2cf51efb98164bea2232f55bce214b02017bee2851bf5da3bacd231aa3b7",
+          "bytes": 93821
+        },
+        {
+          "name": "lm5001-soic8-boost.kicad_pro",
+          "sha256": "c3b3d36cdeb26d85b3bc88d0074992ed81ce61cbbcc3d7c878b6da77ee25fcc5",
+          "bytes": 231
+        },
+        {
+          "name": "lm5001-soic8-boost.kicad_sch",
+          "sha256": "9bae9d606d495b6aa13495e9a3255ba108b6d2a55d41e7d3198b930a6685573d",
+          "bytes": 68712
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "1c1193c785bf4dd5f4eff50a10728ab3cac53973a4a4ecd0ce953ba9c147b765",
+          "bytes": 200
+        },
+        {
+          "name": "symbols/lm5001-soic8-boost.kicad_sym",
+          "sha256": "c5185659b503806ea306cf25467d1cf52f69cc26d3be3bc01d9e24f969e8e12b",
+          "bytes": 4032
+        }
+      ],
+      "totalBytes": 166996
+    },
+    {
+      "id": "lm27761-wson8-pump",
+      "title": "LM27761 Charge Pump",
+      "description": "Charge pump converter · WSON-8.",
+      "category": "charge-pump",
+      "topology": "Charge pump",
+      "package": "WSON-8",
+      "tags": [
+        "Charge pump",
+        "WSON-8",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm27761-wson8-pump",
+      "entry": "lm27761-wson8-pump.kicad_pro",
+      "files": [
+        {
+          "name": "lm27761-wson8-pump.kicad_pcb",
+          "sha256": "de44fdfe0bae4634d31565335dc079037096af4b3b4b40c05b49814e3621a666",
+          "bytes": 104792
+        },
+        {
+          "name": "lm27761-wson8-pump.kicad_pro",
+          "sha256": "fdbe334982915c60b3d1ae8a9cfb9211d25970157c5f6dfb9404266582643815",
+          "bytes": 239
+        },
+        {
+          "name": "lm27761-wson8-pump.kicad_sch",
+          "sha256": "f8bccac054feb36666140765a70137a58f6b9be207f777cf84e86ebf8d0c657f",
+          "bytes": 55530
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "72368b06f0bb6e19f1c8cffc0f23a32267696099d8fc1760c19f0722589758af",
+          "bytes": 200
+        },
+        {
+          "name": "symbols/lm27761-wson8-pump.kicad_sym",
+          "sha256": "ac42c60bc892f59fec469411c19e1b8023fab2aa790157c9076834374ecf43b0",
+          "bytes": 4358
+        }
+      ],
+      "totalBytes": 165119
+    },
+    {
+      "id": "lmr12010-sot236-buck",
+      "title": "LMR12010 Buck",
+      "description": "Buck converter · SOT-23-6.",
+      "category": "buck",
+      "topology": "Buck",
+      "package": "SOT-23-6",
+      "tags": [
+        "Buck",
+        "SOT-23-6",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lmr12010-sot236-buck",
+      "entry": "lmr12010-sot236-buck.kicad_pro",
+      "files": [
+        {
+          "name": "lmr12010-sot236-buck.kicad_pcb",
+          "sha256": "42b78d7c894f1153a9be65451ff6b8194b8cb7b9826dd23e9dd7fb49a2081ffa",
+          "bytes": 139006
+        },
+        {
+          "name": "lmr12010-sot236-buck.kicad_pro",
+          "sha256": "c65bf7edfc628f7bb3d6218a5dda977cf7c13f42138a54db9aae818c67adb4e5",
+          "bytes": 237
+        },
+        {
+          "name": "lmr12010-sot236-buck.kicad_sch",
+          "sha256": "4d1886c3e7fb435883d776565e2ec723960af88d48bd3ac24ee121378d910eb1",
+          "bytes": 77511
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "35bc0a0e8229e4e83788864cab576d1ce54b74c38bad925396bde15b1bb485fc",
+          "bytes": 202
+        },
+        {
+          "name": "symbols/lmr12010-sot236-buck.kicad_sym",
+          "sha256": "71215629b664f725a49162e5c585ed3e88e778304429110341eafc152fed3819",
+          "bytes": 3454
+        }
+      ],
+      "totalBytes": 220410
+    },
+    {
+      "id": "lmr70503-bga8-buckboost",
+      "title": "LMR70503 Buck-Boost",
+      "description": "Buck-Boost converter · BGA-8.",
+      "category": "buck-boost",
+      "topology": "Buck-Boost",
+      "package": "BGA-8",
+      "tags": [
+        "Buck-Boost",
+        "BGA-8",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lmr70503-bga8-buckboost",
+      "entry": "lmr70503-bga8-buckboost.kicad_pro",
+      "files": [
+        {
+          "name": "lmr70503-bga8-buckboost.kicad_pcb",
+          "sha256": "02fed5542cddff556ff546c8208652b7046018352d0508b25c72dd657f4816d1",
+          "bytes": 80017
+        },
+        {
+          "name": "lmr70503-bga8-buckboost.kicad_pro",
+          "sha256": "f68195654843ff0860411d32426e821e3499a161b1019a026513e57f92a374e7",
+          "bytes": 245
+        },
+        {
+          "name": "lmr70503-bga8-buckboost.kicad_sch",
+          "sha256": "303ce58de92fa1da6c73078efb9dd150487ea02820a24f13c90617f5cef7468d",
+          "bytes": 63153
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "0db7dcf388969f13d37e66130ed106b6ceb3cf9249bc476bfe71274bf04f09bd",
+          "bytes": 205
+        },
+        {
+          "name": "symbols/lmr70503-bga8-buckboost.kicad_sym",
+          "sha256": "9c58d14d7fc47c09c2b91458f8532177d13abf6b8178b1f4d3be963c8eb64ca5",
+          "bytes": 3534
+        }
+      ],
+      "totalBytes": 147154
+    },
+    {
+      "id": "lm2598-to220-7-buck",
+      "title": "LM2598 Buck",
+      "description": "Buck converter · TO-220-7.",
+      "category": "buck",
+      "topology": "Buck",
+      "package": "TO-220-7",
+      "tags": [
+        "Buck",
+        "TO-220-7",
+        "KiCad 10",
+        "Power Electronics"
+      ],
+      "author": "OpenElectronics (converted from fleaxiao)",
+      "license": "Apache-2.0",
+      "kicadVersion": "10",
+      "path": "projects/lm2598-to220-7-buck",
+      "entry": "lm2598-to220-7-buck.kicad_pro",
+      "files": [
+        {
+          "name": "lm2598-to220-7-buck.kicad_pcb",
+          "sha256": "e7bab5854318a5f7beafe19d3b685840685a984f435bc7224dc9c25df98433a9",
+          "bytes": 122710
+        },
+        {
+          "name": "lm2598-to220-7-buck.kicad_pro",
+          "sha256": "2dc7d8e53acccb41d62aff53fb70c2827ded39d223824dbb183354b68fea5c6e",
+          "bytes": 235
+        },
+        {
+          "name": "lm2598-to220-7-buck.kicad_sch",
+          "sha256": "5074d7bee33f8010ba85d7e64cd477713779e70b3533b0440c5377d3ccce01a6",
+          "bytes": 75320
+        },
+        {
+          "name": "sym-lib-table",
+          "sha256": "f4e890a818de61ee81b913900e03398ea7c5a449520b1d2b01a3c7b41f8d5670",
+          "bytes": 201
+        },
+        {
+          "name": "symbols/lm2598-to220-7-buck.kicad_sym",
+          "sha256": "2de98bdcef44d9a7e6debd041962721c19ad26c59b5fdb6436c4cdf464927b05",
+          "bytes": 3809
+        }
+      ],
+      "totalBytes": 202275
+    }
+  ]
+}

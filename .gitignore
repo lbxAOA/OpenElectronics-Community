@@ -1,0 +1,13 @@
+*.kicad_prl
+~*.lck
+_autosave-*.kicad_sch
+_autosave-*.kicad_pcb
+.DS_Store
+Thumbs.db
+Desktop.ini
+**/schematic-spice/
+**/spice-simulation/
+**/layout-thermal/
+**/spice/
+**/thermal/
+**/*-backups/
